@@ -28,6 +28,7 @@
 - [`Minishell-Pokemon`](https://github.com/72Gregorio72/miniShellPokemon) —  custom shell built in C, extended with a Pokémon-flavored layer. (42)
 - [`Ft_IRC`](https://github.com/72Gregorio72/IRC) — an IRC server with a bot to play Balatro. (42)
 - [`cub3D`](https://github.com/72Gregorio72/Cub3d) — 3D representation of a maze using raycasting in C. (42)
+- [`RGB-EXPLORER`](https://github.com/vcastald/RGB-EXPLORER) — Typescript webapp to keep track of RGB assets. (Hackathon)
 
 ---
 ### Languages and tools
