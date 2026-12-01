@@ -39,6 +39,8 @@
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Ocaml](https://img.shields.io/badge/Ocaml-%23ED8B00.svg?style=for-the-badge&logo=Ocaml&logoColor=white)
+
 
 ---
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ValentinoCastaldini-58a6ff?style=flat&logo=linkedin&labelColor=0d1117)](https://linkedin.com/in/valentino-castaldini-7a3788362)
