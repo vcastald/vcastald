@@ -13,7 +13,7 @@
 ---
 ### Organizations
 
-**[@BitPolito](https://github.com/BitPolito)** cryptography team — open-source projects about the Bitcoin world
+**[@BitPolito](https://github.com/BitPolito)** cryptography team — open-source projects regarding Bitcoin
 
 ---
 ### Education
